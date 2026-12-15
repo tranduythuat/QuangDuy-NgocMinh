@@ -344,6 +344,17 @@ header {
     text-transform: uppercase;
 }
 
+.venue .qr-map {
+    margin: 5% 0;
+}
+
+.venue .qr-map img {
+    max-width: 150px;
+    width: 100%;
+    height: auto;
+
+}
+
 .venue .btn-map {
     font-family: "SVN-GothamLight", sans-serif;
     font-size: 14px;
@@ -410,6 +421,10 @@ header {
     .venue .venue-address {
         font-size: calc((14 / 500) * 100vw);
         letter-spacing: calc((0.5 / 500) * 100vw);
+    }
+
+    .venue .qr-map img {
+        max-width: calc((150 / 500) * 100vw);
     }
 
     .venue .btn-map {
