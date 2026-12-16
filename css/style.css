@@ -229,6 +229,10 @@ header {
         font-size: calc((10 / 500) * 100vw);
     }
 
+    .main-photo .img-box .hero-img {
+        width: calc((315 / 500) * 100vw);
+    }
+
 }
 
 
@@ -352,7 +356,12 @@ header {
     max-width: 150px;
     width: 100%;
     height: auto;
+}
 
+.venue .qr-map .text {
+    font-family: var(--font-gotham-light);
+    margin-top: 2%;
+    font-size: 14px;
 }
 
 .venue .btn-map {
@@ -425,6 +434,10 @@ header {
 
     .venue .qr-map img {
         max-width: calc((150 / 500) * 100vw);
+    }
+
+    .venue .qr-map .text {
+        font-size: calc((14 / 500) * 100vw);
     }
 
     .venue .btn-map {
