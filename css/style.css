@@ -105,7 +105,7 @@ header {
 }
 
 .names h1 {
-    font-size: 99px;
+    font-size: 96px;
     font-weight: 600;
     line-height: 1;
     color: var(--primary-color);
@@ -140,7 +140,7 @@ header {
     }
 
     .names h1 {
-        font-size: calc((99 / 500) * 100vw);
+        font-size: calc((96 / 500) * 100vw);
     }
 }
 
