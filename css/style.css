@@ -100,12 +100,12 @@ header {
     background-position: 45% 0%, 93% 100%;
     background-size: 40%, 45%;
     background-repeat: no-repeat, no-repeat;
-    text-align: center;
-    padding: 4% 3% 10%;
+    width: 100%;
+    aspect-ratio: 500 / 284;
 }
 
 .names h1 {
-    font-size: 93px;
+    font-size: 90px;
     font-weight: 600;
     line-height: 1;
     color: var(--primary-color);
@@ -114,17 +114,21 @@ header {
 }
 
 .names h1:first-child {
-    text-align: left;
+    position: absolute;
+    top: 8%;
+    left: 3%;
 }
 
 .names h1:last-child {
-    text-align: left;
+    position: absolute;
+    bottom: 19%;
+    right: 5%;
 }
 
 .names h1:first-child::after {
     content: '';
     position: absolute;
-    right: 0;
+    right: -10%;
     top: 58%;
     display: block;
     height: 1px;
@@ -140,7 +144,7 @@ header {
     }
 
     .names h1 {
-        font-size: calc((93 / 500) * 100vw);
+        font-size: calc((90 / 500) * 100vw);
     }
 }
 
