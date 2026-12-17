@@ -528,7 +528,7 @@ header {
 
 
 .timeline .timeline-items .timeline-item div {
-    margin: 0 5%;
+    margin: 0 0%;
 }
 
 .timeline .timeline-items .timeline-item .time-icon {
@@ -556,6 +556,7 @@ header {
 
 .time-text p {
     line-height: 1.2;
+    width: 100%;
 }
 
 @media (max-width: 500px) {
